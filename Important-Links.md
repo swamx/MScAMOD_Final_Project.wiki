@@ -1,0 +1,1 @@
+* Min,Max and Mapreduce: http://slogix.in/how-to-find-max-and-min-value-in-hadoop
